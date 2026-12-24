@@ -20,7 +20,9 @@ and converts the extracted text into audio files.
 ## Limitations
 
 Currently extracts selectable text rather than text from scanned PDF images.
+
 Generates one MP3 file per page.
+
 Requires an internet connection for gTTS.
 
 
