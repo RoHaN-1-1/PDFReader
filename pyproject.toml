@@ -1,0 +1,11 @@
+[project]
+name = "pdfreader"
+version = "0.1.0"
+description = "PDF Reader with Text-to-Speech"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "gtts",
+    "pymupdf",
+    "pillow"
+]
